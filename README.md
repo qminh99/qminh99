@@ -4,7 +4,7 @@ I build web apps and interactive 3D experiences. I like working on the details t
 
 ## Selected projects
 
-### [RepLog](https://github.com/qminh99/gym_tracker) · [Try the app](https://qminh99.github.io/gym_tracker/)
+### [RepLog](https://github.com/qminh99/gym_tracker) · [Try the app](https://gettowork-two.vercel.app/)
 
 I built this workout tracker for days when my training schedule changes. I can start any routine, swap exercises, and see the weight and reps from my last session alongside each new set. A service worker keeps the app available offline, and workout history stays on the device.
 
